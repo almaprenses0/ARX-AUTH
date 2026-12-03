@@ -1,0 +1,16 @@
+{
+  "name": "sado-protect",
+  "version": "2.0.0",
+  "description": "SADO PROTECT web dashboard and Discord bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": "\u003E=18.0.0"
+  }
+}
